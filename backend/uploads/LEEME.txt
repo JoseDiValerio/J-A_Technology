@@ -1,0 +1,2 @@
+Las siete ilustraciones de componentes de esta carpeta se utilizan como imagenes locales de demostracion.
+El script seed.js registra sus rutas para que el catalogo pueda mostrarlas sin depender de URLs externas.
