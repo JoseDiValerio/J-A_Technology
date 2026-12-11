@@ -7,7 +7,9 @@ Tienda en linea de componentes para computadoras. Proyecto academico desarrollad
 - Adrian Paulino - Matricula 2025-1937
 - Jose Di Valerio - Matricula 2025-1887
 
-La distribucion de responsabilidades se puede ajustar de acuerdo con los aportes reales de cada integrante. Ambos deben realizar commits propios en el repositorio.
+Las responsabilidades se distribuyeron de la siguiente manera:
+- Backend - Jose Di Valerio
+- Frontend - Adrian Paulino 
 
 ## Requisitos
 
